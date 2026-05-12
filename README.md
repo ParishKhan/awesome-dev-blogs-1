@@ -114,3 +114,6 @@ All blogs added in this repository are crawled by [devblogs-aggregator](https://
 
 #### M Individual
 * Marko Denic https://denic.hashnode.dev
+
+#### P Individual
+* Parish Khan https://parish.cv
